@@ -1,6 +1,6 @@
-# Conversor Y Calculadora de Presupuesto de viaje (`calculadora_jd`) 📱
+# Conversor Y Calculadora de Presupuesto de viaje (`calculadora_sp`) 📱
 
-¡Hola! Soy **Daniel** 👋 👨‍💻, estudiante de Desarrollo de Software y fundador de **RoxMonTech** y **Prodisec**.
+¡Hola! Soy **Samara** 👋 👨‍💻, estudiante de Desarrollo de Software y cofundadora de **RoxMonTech**.
 
 <div align="center">
 <img width="800" alt="RoxMonTech Logo" src="./RoxMonTech.png" />
@@ -64,8 +64,7 @@ calculadora_jd/
 ---
 
 ## 👨‍💻 Sobre mí
-- 🔭 Actualmente enfocado en la carrera de **Desarrollo de Software**.
+- 🔭 Actualmente enfocada en la carrera de **Desarrollo de Software**.
 - ☁️ Preparándome para la certificación **Azure Developer Associate**.
-- 📈 Fundador de **RoxMonTech** y **Prodisec**.
-- 🌿 Interesado en el desarrollo de soluciones tecnológicas para optimizar procesos en diferentes industrias (Proyecto **CannaAzure Ecuador**).
-- 📫 GitHub: [Eluzu](https://github.com/Eluzu)
+- 📈 Cofundadora de **RoxMonTech**.
+- 📫 GitHub: [SYD521](https://github.com/SYD521)
